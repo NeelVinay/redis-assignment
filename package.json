@@ -1,0 +1,16 @@
+{
+  "name": "redis-assignment",
+  "version": "1.0.0",
+  "description": "Assignment 6 - Redis queries built on MongoDB tweet data",
+  "scripts": {
+    "query1": "node Query1.js",
+    "query2": "node Query2.js",
+    "query3": "node Query3.js",
+    "query4": "node Query4.js",
+    "query5": "node Query5.js"
+  },
+  "dependencies": {
+    "mongodb": "^6.3.0",
+    "redis": "^4.6.13"
+  }
+}
